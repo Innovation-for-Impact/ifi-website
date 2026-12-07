@@ -7,7 +7,6 @@ import TeamPage from "./components/react/team-page";
 import RecruitmentPage from "./components/react/recruitment-page";
 import { SiteFooter } from "./components/react/site-footer";
 import { SiteNav } from "./components/react/site-nav";
-
 const routes: Record<string, React.ComponentType> = {
   "/": HomePage,
   "/index.html": HomePage,
